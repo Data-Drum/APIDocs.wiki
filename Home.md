@@ -9,4 +9,6 @@ Every time you want to edit and see:
 When you want to build:
 `bundle exec middleman build --clean`
 
-And then the docs are in `/opt/bitnami/apps/API/public` on the API instance. However, I haven't got permission to upload the files created by the last command by FTP. How to do?
+Then copy the built folder contents to the `API` repo in the `public` folder.
+
+Then add `<script id="ze-snippet" src="https://static.zdassets.com/ekr/snippet.js?key=71097c52-ed7a-4e63-b9d8-ab82a823829c"> </script>` just above `</head>`
